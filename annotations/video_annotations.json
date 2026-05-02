@@ -1,0 +1,202 @@
+[
+  {
+    "time": "00:10",
+    "type": "Digit",
+    "category": "Number",
+    "description": "2706",
+    "confidence": 1.0,
+    "time_seconds": 10
+  },
+  {
+    "time": "00:27",
+    "type": "Kanji",
+    "category": "Text",
+    "description": "湯呑 (yunomi - tea cup)",
+    "confidence": 1.0,
+    "time_seconds": 27
+  },
+  {
+    "time": "00:36",
+    "type": "Digit",
+    "category": "Number",
+    "description": "4785",
+    "confidence": 1.0,
+    "time_seconds": 36
+  },
+  {
+    "time": "00:48",
+    "type": "Face",
+    "category": "Person",
+    "description": "Face image",
+    "confidence": 1.0,
+    "time_seconds": 48
+  },
+  {
+    "time": "00:56",
+    "type": "Hiragana",
+    "category": "Text",
+    "description": "ねど一 (nedoko - bed)",
+    "confidence": 0.8,
+    "time_seconds": 56
+  },
+  {
+    "time": "01:26",
+    "type": "Object",
+    "category": "Animal",
+    "description": "Squirrel figure",
+    "confidence": 1.0,
+    "time_seconds": 86
+  },
+  {
+    "time": "01:35",
+    "type": "Object",
+    "category": "Tool",
+    "description": "Light bulb",
+    "confidence": 1.0,
+    "time_seconds": 95
+  },
+  {
+    "time": "01:47",
+    "type": "Body",
+    "category": "Person",
+    "description": "man",
+    "confidence": 1.0,
+    "time_seconds": 107
+  },
+  {
+    "time": "01:55",
+    "type": "Face",
+    "category": "Person",
+    "description": "man's face",
+    "confidence": 1.0,
+    "time_seconds": 115
+  },
+  {
+    "time": "02:00",
+    "type": "Object",
+    "category": "Toy",
+    "description": "truck toy / Digger toy",
+    "confidence": 1.0,
+    "time_seconds": 120
+  },
+  {
+    "time": "02:08",
+    "type": "Object",
+    "category": "Tool",
+    "description": "metal pipe / Rubix cube",
+    "confidence": 1.0,
+    "time_seconds": 128
+  },
+  {
+    "time": "02:26",
+    "type": "Body",
+    "category": "Person",
+    "description": "woman",
+    "confidence": 1.0,
+    "time_seconds": 146
+  },
+  {
+    "time": "02:31",
+    "type": "Face",
+    "category": "Person",
+    "description": "woman's face",
+    "confidence": 1.0,
+    "time_seconds": 151
+  },
+  {
+    "time": "02:46",
+    "type": "Face",
+    "category": "Person",
+    "description": "Face image 2 / small child on photo",
+    "confidence": 1.0,
+    "time_seconds": 166
+  },
+  {
+    "time": "02:54",
+    "type": "Body",
+    "category": "Person",
+    "description": "man (Person bottom 2)",
+    "confidence": 1.0,
+    "time_seconds": 174
+  },
+  {
+    "time": "03:11",
+    "type": "Object",
+    "category": "Toy",
+    "description": "Ball falling in",
+    "confidence": 1.0,
+    "time_seconds": 191
+  },
+  {
+    "time": "03:22",
+    "type": "Object",
+    "category": "Toy",
+    "description": "tennis ball (closeup)",
+    "confidence": 1.0,
+    "time_seconds": 202
+  },
+  {
+    "time": "03:34",
+    "type": "Body",
+    "category": "Person",
+    "description": "woman / Sitting person reading",
+    "confidence": 1.0,
+    "time_seconds": 214
+  },
+  {
+    "time": "03:42",
+    "type": "Kanji",
+    "category": "Text",
+    "description": "飛行機 (hikoki - airplane)",
+    "confidence": 1.0,
+    "time_seconds": 222
+  },
+  {
+    "time": "03:51",
+    "type": "Digit",
+    "category": "Number",
+    "description": "1539",
+    "confidence": 1.0,
+    "time_seconds": 231
+  },
+  {
+    "time": "03:53",
+    "type": "Kanji",
+    "category": "Text",
+    "description": "本 (hon - book)",
+    "confidence": 1.0,
+    "time_seconds": 233
+  },
+  {
+    "time": "03:56",
+    "type": "Body",
+    "category": "Person",
+    "description": "babe's body / Baby in dress",
+    "confidence": 1.0,
+    "time_seconds": 236
+  },
+  {
+    "time": "03:58",
+    "type": "Digit",
+    "category": "Number",
+    "description": "3532",
+    "confidence": 1.0,
+    "time_seconds": 238
+  },
+  {
+    "time": "04:01",
+    "type": "Kanji",
+    "category": "Text",
+    "description": "犬 (inu - dog)",
+    "confidence": 1.0,
+    "time_seconds": 241
+  },
+  {
+    "time": "04:05",
+    "type": "Face",
+    "category": "Person",
+    "description": "man's face (Person face 3)",
+    "confidence": 1.0,
+    "time_seconds": 245
+  }
+]

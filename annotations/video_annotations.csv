@@ -1,0 +1,26 @@
+time,type,category,description,confidence,time_seconds
+00:10,Digit,Number,2706,1.0,10
+00:27,Kanji,Text,湯呑 (yunomi - tea cup),1.0,27
+00:36,Digit,Number,4785,1.0,36
+00:48,Face,Person,Face image,1.0,48
+00:56,Hiragana,Text,ねど一 (nedoko - bed),0.8,56
+01:26,Object,Animal,Squirrel figure,1.0,86
+01:35,Object,Tool,Light bulb,1.0,95
+01:47,Body,Person,man,1.0,107
+01:55,Face,Person,man's face,1.0,115
+02:00,Object,Toy,truck toy / Digger toy,1.0,120
+02:08,Object,Tool,metal pipe / Rubix cube,1.0,128
+02:26,Body,Person,woman,1.0,146
+02:31,Face,Person,woman's face,1.0,151
+02:46,Face,Person,Face image 2 / small child on photo,1.0,166
+02:54,Body,Person,man (Person bottom 2),1.0,174
+03:11,Object,Toy,Ball falling in,1.0,191
+03:22,Object,Toy,tennis ball (closeup),1.0,202
+03:34,Body,Person,woman / Sitting person reading,1.0,214
+03:42,Kanji,Text,飛行機 (hikoki - airplane),1.0,222
+03:51,Digit,Number,1539,1.0,231
+03:53,Kanji,Text,本 (hon - book),1.0,233
+03:56,Body,Person,babe's body / Baby in dress,1.0,236
+03:58,Digit,Number,3532,1.0,238
+04:01,Kanji,Text,犬 (inu - dog),1.0,241
+04:05,Face,Person,man's face (Person face 3),1.0,245
